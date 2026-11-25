@@ -346,20 +346,59 @@ const { use } = require("react");
 // }
 // user.greet()
 
-function User(name,age){
-   this.name = name
-   this.age = age,
+// function User(name,age){
+//    this.name = name
+//    this.age = age,
    
-   User.prototype.greet = () => {
-    console.log(`hello your name is- ${this.name}, And your age is- ${this.age}`);
+//    User.prototype.greet = () => {
+//     console.log(`hello your name is- ${this.name}, And your age is- ${this.age}`);
     
-   }
-}
-const user1 = new User("om",22)
-const user2 = new User("ram",108)
+//    }
+// }
+// const user1 = new User("om",22)
+// const user2 = new User("ram",108)
 
-user1.greet()
-user2.greet()
+// user1.greet()
+// user2.greet()
+
+// function User(name, age){
+//    this.name = name
+//    this.age = age
+// }
+
+// const u1 = new User("om",22)
+// console.log(u1.name);
+
+function User(name,age){
+   this.name=name
+   this.age=age
+}
+User.prototype.greet = function(){
+   console.log(`hello ${this.name}, your age is ${this.age}`);
+}
+const u1 = new User("om",22)
+const u2 = new User("ram", 108)
+u1.greet();
+u2.greet()
+console.log(u1.greet===u2.greet);
+
+
+// function User(name,age){
+//    this.name=name
+//    this.age=age
+//    function greet(){
+//       console.log(`hello ${name}, your age is ${age}`);
+//    }
+//    greet()
+// }
+// const u1 = new User("om",22)
+// const u2 = new User("ram",108)
+
+// console.log(u1===u2);
+
+
+
+
 
 
 

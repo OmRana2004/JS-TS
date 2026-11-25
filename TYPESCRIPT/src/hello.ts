@@ -8,17 +8,17 @@
 // }
 // console.log(user);
 
-interface User {
-    name: string;
-    age: number;
-    engineer: (boolean | string)[]
-}
-let user1: User = {
-    name: "RAM",
-    age: 22,
-    engineer: [true, "yes"]
-}
-console.log(user1);
+// interface User {
+//     name: string;
+//     age: number;
+//     engineer: (boolean | string)[]
+// }
+// let user1: User = {
+//     name: "RAM",
+//     age: 22,
+//     engineer: [true, "yes"]
+// }
+// console.log(user1);
 
 
 
@@ -36,3 +36,20 @@ console.log(user1);
 
 
 
+// let uname : {name: string , age: number} = {
+//     name: "om",
+//     age: 22
+// }
+
+// console.log(uname);
+
+// let test:(string | number)[] = ["om", 22]
+// console.log(test);
+
+// let om : {name: string}
+
+
+function printId(id){
+    console.log(id);
+    
+}
