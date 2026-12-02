@@ -49,7 +49,16 @@
 // let om : {name: string}
 
 
-function printId(id){
-    console.log(id);
-    
+// function printId(id:string | number | boolean){
+//     console.log(id);
+// }
+// printId("om")
+// printId(22)
+// printId(true)
+
+const printId = (id : string | number) => {
+   console.log(id);
+   
 }
+printId("om")
+printId(22)

@@ -369,18 +369,18 @@ const { use } = require("react");
 // const u1 = new User("om",22)
 // console.log(u1.name);
 
-function User(name,age){
-   this.name=name
-   this.age=age
-}
-User.prototype.greet = function(){
-   console.log(`hello ${this.name}, your age is ${this.age}`);
-}
-const u1 = new User("om",22)
-const u2 = new User("ram", 108)
-u1.greet();
-u2.greet()
-console.log(u1.greet===u2.greet);
+// function User(name,age){
+//    this.name=name
+//    this.age=age
+// }
+// User.prototype.greet = function(){
+//    console.log(`hello ${this.name}, your age is ${this.age}`);
+// }
+// const u1 = new User("om",22)
+// const u2 = new User("ram", 108)
+// u1.greet();
+// u2.greet()
+// console.log(u1.greet===u2.greet);
 
 
 // function User(name,age){
@@ -397,6 +397,17 @@ console.log(u1.greet===u2.greet);
 // console.log(u1===u2);
 
 
+// function greet(name){
+//    console.log(`Hello ${name}`);
+// }
+// greet("om")
+
+const printId = (id) => {
+   console.log(id);
+   
+}
+printId("om")
+printId(22)
 
 
 
