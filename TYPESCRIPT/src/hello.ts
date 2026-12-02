@@ -61,4 +61,10 @@ const printId = (id : string | number) => {
    
 }
 printId("om")
-printId(22)
+printId(22) 
+
+
+
+
+
+

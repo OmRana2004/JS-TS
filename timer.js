@@ -402,12 +402,11 @@ const { use } = require("react");
 // }
 // greet("om")
 
-const printId = (id) => {
-   console.log(id);
-   
+user = {
+   name: "om",
+   age: 22
 }
-printId("om")
-printId(22)
+console.log(user);
 
 
 
