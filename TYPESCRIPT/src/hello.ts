@@ -56,13 +56,16 @@
 // printId(22)
 // printId(true)
 
-const printId = (id : string | number) => {
-   console.log(id);
+// const printId = (id : string | number) => {
+//    console.log(id);
    
-}
-printId("om")
-printId(22) 
+// }
+// printId("om")
+// printId(22) 
 
+let name : string | number = 22;
+// name = 'om'
+console.log(name);
 
 
 
