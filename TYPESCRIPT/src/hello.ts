@@ -63,9 +63,9 @@
 // printId("om")
 // printId(22) 
 
-let name : string | number = 22;
-// name = 'om'
-console.log(name);
+// let name : string | number = 22;
+// // name = 'om'
+// console.log(name);
 
 
 
