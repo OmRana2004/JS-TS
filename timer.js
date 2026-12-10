@@ -402,11 +402,21 @@ const { use } = require("react");
 // }
 // greet("om")
 
-user = {
-   name: "om",
-   age: 22
+function getDetails(person) {
+    if ("permissions" in person) {
+        console.log(person.permissions);
+    } else {
+        console.log(person);
+    }
 }
-console.log(user);
+
+// Example usage:
+const user1 = { name: "Om", email: "om@example.com" };
+const admin1 = { name: "Admin", permissions: ["read", "write"] };
+
+getDetails(user1);  // Output: om@example.com
+getDetails(admin1); // Output: [ 'read', 'write' ]
+
 
 
 
