@@ -71,13 +71,32 @@
 // let len = (value as string).length
 // console.log(len);
 
-let data : unknown = "om"
-if(typeof data === "string"){
-console.log(data.toUpperCase());
+// let data : unknown = "om"
+// if(typeof data === "string"){
+// console.log(data.toUpperCase());
+// }
+// if(typeof data === "number"){
+//     console.log(data.toFixed(2));  
+// }
+
+// let value: any;
+
+// value = "Hello";
+// console.log(value.toUpperCase());
+// value = 100;
+// console.log(value.toFixed(2));
+
+// value = true;
+
+
+let value : unknown = 22
+if(typeof value === "string"){
+    console.log(value);
+} else {
+    console.log("INVALID INPUT!");
+    
 }
-if(typeof data === "number"){
-    console.log(data.toFixed(2));  
-}
+
 
 
 
