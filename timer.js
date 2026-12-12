@@ -417,10 +417,8 @@ const { use } = require("react");
 // getDetails(user1);  // Output: om@example.com
 // getDetails(admin1); // Output: [ 'read', 'write' ]
 
-const user = (name,age) => {
-   console.log(`hi ${name} your are is ${age}`);
-}
-user("om", 22)
+let name = "om"
+let om = name.map
 
 
 

@@ -67,6 +67,19 @@
 // // name = 'om'
 // console.log(name);
 
+// let value: unknown = "omrana"
+// let len = (value as string).length
+// console.log(len);
+
+let data : unknown = "om"
+if(typeof data === "string"){
+console.log(data.toUpperCase());
+}
+if(typeof data === "number"){
+    console.log(data.toFixed(2));  
+}
+
+
 
 
 
