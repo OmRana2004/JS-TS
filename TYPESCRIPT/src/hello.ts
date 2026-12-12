@@ -119,6 +119,12 @@ let greet : unknown;
 greet = "om"
 console.log(greet);
 
+function infiniteLoop(): never {
+  while (true) {
+    console.log("Running...");
+  }
+}
+infiniteLoop()
 
 
 
