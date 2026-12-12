@@ -89,13 +89,35 @@
 // value = true;
 
 
-let value : unknown = 22
-if(typeof value === "string"){
-    console.log(value);
-} else {
-    console.log("INVALID INPUT!");
+// let value : unknown = 22
+// if(typeof value === "string"){
+//     console.log(value.length);
+// } else {
+//     console.log("INVALID INPUT!");
     
+// }
+
+
+
+// let om : unknown = "rana"
+// let len = (om as string).length
+
+// console.log(len);
+
+let greeting = (greet: unknown) =>{
+    if(typeof greet === "string"){
+        console.log(`hi your name is ${greet}`);
+    } else {
+        console.log("invalid input");
+        
+    }
 }
+greeting("om")
+greeting(22)
+
+let greet : unknown;
+greet = "om"
+console.log(greet);
 
 
 
