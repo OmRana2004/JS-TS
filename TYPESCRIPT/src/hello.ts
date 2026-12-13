@@ -126,12 +126,12 @@
 // }
 // infiniteLoop()
 
-type TeaType = "masala" | "ginger" | "lemon"
-const order = (t : TeaType) => {
-    console.log(t);
+// type TeaType = "masala" | "ginger" | "lemon"
+// const order = (t : TeaType) => {
+//     console.log(t);
     
-}
- order("lemon") 
+// }
+//  order("lemon") 
 
 
 

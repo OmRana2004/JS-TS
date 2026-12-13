@@ -1,23 +1,45 @@
-interface User {
-    name: string;
-    age: number;
+// interface User {
+//     name: string;
+//     age: number;
+// }
+
+// const user:User =  {
+//   name: "om",
+//   age: 22
+// };
+
+// console.log(user);
+
+// type User1 = {
+//     name: number;
+//     age: string
+// }
+
+// const user1:User =  {
+//   name: "om",
+//   age: 22
+// };
+
+// console.log(user);
+
+// function chai(order: {type: string; sugar: number}) {
+//   console.log(order);
+// }
+// chai({type: "ginger", sugar: 2})
+
+type Chai = {
+  type: string;
+  price: number
 }
 
-const user:User =  {
-  name: "om",
-  age: 22
-};
-
-console.log(user);
-
-type User1 = {
-    name: number;
-    age: string
+function chai(order : Chai) {
+  console.log(`Making ${order.type} chai`);
+}
+function bill(order : Chai) {
+  console.log(`bill of ${order.type} chai is: ${order.price}`);
 }
 
-const user1:User =  {
-  name: "om",
-  age: 22
-};
+const myOrder: Chai = {type: "ginger", price: 20}
 
-console.log(user);
+chai(myOrder)
+bill(myOrder)
