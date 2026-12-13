@@ -104,28 +104,34 @@
 
 // console.log(len);
 
-let greeting = (greet: unknown) =>{
-    if(typeof greet === "string"){
-        console.log(`hi your name is ${greet}`);
-    } else {
-        console.log("invalid input");
+// let greeting = (greet: unknown) =>{
+//     if(typeof greet === "string"){
+//         console.log(`hi your name is ${greet}`);
+//     } else {
+//         console.log("invalid input");
         
-    }
+//     }
+// }
+// greeting("om")
+// greeting(22)
+
+// let greet : unknown;
+// greet = "om"
+// console.log(greet);
+
+// function infiniteLoop(): never {
+//   while (true) {
+//     console.log("Running...");
+//   }
+// }
+// infiniteLoop()
+
+type TeaType = "masala" | "ginger" | "lemon"
+const order = (t : TeaType) => {
+    console.log(t);
+    
 }
-greeting("om")
-greeting(22)
-
-let greet : unknown;
-greet = "om"
-console.log(greet);
-
-function infiniteLoop(): never {
-  while (true) {
-    console.log("Running...");
-  }
-}
-infiniteLoop()
-
+ order("lemon") 
 
 
 
