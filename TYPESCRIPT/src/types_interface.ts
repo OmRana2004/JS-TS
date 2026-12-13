@@ -27,19 +27,26 @@
 // }
 // chai({type: "ginger", sugar: 2})
 
-type Chai = {
-  type: string;
-  price: number
-}
+// type Chai = {
+//   type: string;
+//   price: number
+// }
 
-function chai(order : Chai) {
-  console.log(`Making ${order.type} chai`);
-}
-function bill(order : Chai) {
-  console.log(`bill of ${order.type} chai is: ${order.price}`);
-}
+// function chai(order : Chai) {
+//   console.log(`Making ${order.type} chai`);
+// }
+// function bill(order : Chai) {
+//   console.log(`bill of ${order.type} chai is: ${order.price}`);
+// }
 
-const myOrder: Chai = {type: "ginger", price: 20}
+// const myOrder: Chai = {type: "ginger", price: 20}
 
-chai(myOrder)
-bill(myOrder)
+// chai(myOrder)
+// bill(myOrder)
+
+type TeaType = "ginger" | "lemon" | "masala"
+
+const tea = (t : TeaType[]) => {
+  console.log(t);
+}
+tea(["masala", "ginger"])
