@@ -44,9 +44,22 @@
 // chai(myOrder)
 // bill(myOrder)
 
-type TeaType = "ginger" | "lemon" | "masala"
+// type TeaType = "ginger" | "lemon" | "masala"
 
-const tea = (t : TeaType[]) => {
-  console.log(t);
+// const tea = (t : TeaType[]) => {
+//   console.log(t);
+// }
+// tea(["masala", "ginger"])
+
+interface User {
+  name: string;
+  age: number;
+  isUser: boolean
 }
-tea(["masala", "ginger"])
+const user : User = {
+  name: "om",
+  age: 22,
+  isUser: true
+}
+console.log(user);
+
