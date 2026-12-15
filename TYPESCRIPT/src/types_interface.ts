@@ -51,15 +51,28 @@
 // }
 // tea(["masala", "ginger"])
 
-interface User {
+// interface User {
+//   name: string;
+//   age: number;
+//   isUser: boolean
+// }
+// const user : User = {
+//   name: "om",
+//   age: 22,
+//   isUser: true
+// }
+// console.log(user);
+
+type User = {
   name: string;
-  age: number;
-  isUser: boolean
+  email: string
 }
-const user : User = {
-  name: "om",
-  age: 22,
-  isUser: true
+type Admin = User & {
+  permission: string[]
 }
-console.log(user);
+
+const user = (u : User) => {
+  console.log(u);
+}
+user("om", "om.gmail.com")
 

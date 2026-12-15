@@ -417,8 +417,16 @@ const { use } = require("react");
 // getDetails(user1);  // Output: om@example.com
 // getDetails(admin1); // Output: [ 'read', 'write' ]
 
-let name = "om"
-let om = name.map
+function User (name, email){
+   this.name = name;
+   this.email = email
+}
+const u1 = new User("om","om.gmail.com")
+   const u2 = new User("ram","ram.gmail.com")
+   
+   console.log(u1);
+   console.log(u2.name);
+
 
 
 
