@@ -66,11 +66,31 @@
  // ########################################################################################
    // Yahan & ko intersection operator kehte hain.
   //   Iska matlab Admin mein User ki saari properties + permissions property hongi.
-type User = {
+// type User = {
+//   name: string;
+//   email: string
+// }
+// type Admin = User & {
+//   permission: string[]
+// }
+
+// const user = (u : User) => {
+//   console.log(u);
+// }
+// user({name: "om", email: "om.gmail.com"})
+
+// const admin = (a : Admin) => {
+//   console.log(a);
+// }
+// admin({name: "om", email: "om.gmail.com", permission:["editing", "tempring"]})
+
+// #######################################################################################
+  // Yahan extends ka use karke Admin ne User ka structure inherit kar liya.
+interface User  {
   name: string;
   email: string
 }
-type Admin = User & {
+interface Admin extends User  {
   permission: string[]
 }
 
