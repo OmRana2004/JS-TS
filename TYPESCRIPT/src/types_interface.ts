@@ -63,6 +63,9 @@
 // }
 // console.log(user);
 
+ // ########################################################################################
+   // Yahan & ko intersection operator kehte hain.
+  //   Iska matlab Admin mein User ki saari properties + permissions property hongi.
 type User = {
   name: string;
   email: string
@@ -74,5 +77,10 @@ type Admin = User & {
 const user = (u : User) => {
   console.log(u);
 }
-user("om", "om.gmail.com")
+user({name: "om", email: "om.gmail.com"})
+
+const admin = (a : Admin) => {
+  console.log(a);
+}
+admin({name: "om", email: "om.gmail.com", permission:["editing", "tempring"]})
 
