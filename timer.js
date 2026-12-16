@@ -417,15 +417,36 @@ const { use } = require("react");
 // getDetails(user1);  // Output: om@example.com
 // getDetails(admin1); // Output: [ 'read', 'write' ]
 
-function User (name, email){
-   this.name = name;
-   this.email = email
-}
-const u1 = new User("om","om.gmail.com")
-   const u2 = new User("ram","ram.gmail.com")
+// function User (name, email){
+//    this.name = name;
+//    this.email = email
+// }
+// const u1 = new User("om","om.gmail.com")
+//    const u2 = new User("ram","ram.gmail.com")
    
-   console.log(u1);
-   console.log(u2.name);
+//    console.log(u1);
+//    console.log(u2.name);
+
+// let str = "omrana"
+// let revs = ""
+// for(let i = str.length-1; i >= 0; i--) {
+//    revs += str[i]
+// }
+// console.log(revs);
+
+const countVowel = (str) => {
+   count = 0;
+   for(let i = 0; i < str.length; i++) {
+      if("aeiouAEIOU".includes(str[i])){
+         count++
+      }
+   }
+   return count;
+}
+console.log(countVowel("aeiouomrana"));
+
+
+
 
 
 
