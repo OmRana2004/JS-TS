@@ -434,16 +434,22 @@ const { use } = require("react");
 // }
 // console.log(revs);
 
-const countVowel = (str) => {
-   count = 0;
-   for(let i = 0; i < str.length; i++) {
-      if("aeiouAEIOU".includes(str[i])){
-         count++
-      }
-   }
-   return count;
-}
-console.log(countVowel("aeiouomrana"));
+// const countVowel = (str) => {
+//    count = 0;
+//    for(let i = 0; i < str.length; i++) {
+//       if("aeiouAEIOU".includes(str[i])){
+//          count++
+//       }
+//    }
+//    return count;
+// }
+// console.log(countVowel("aeiouomrana"));
+
+
+
+//AEGCDFB
+
+
 
 
 
