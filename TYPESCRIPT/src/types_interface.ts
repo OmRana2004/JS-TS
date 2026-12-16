@@ -86,21 +86,40 @@
 
 // #######################################################################################
   // Yahan extends ka use karke Admin ne User ka structure inherit kar liya.
-interface User  {
+// interface User  {
+//   name: string;
+//   email: string
+// }
+// interface Admin extends User  {
+//   permission: string[]
+// }
+
+// const user = (u : User) => {
+//   console.log(u);
+// }
+// user({name: "om", email: "om.gmail.com"})
+
+// const admin = (a : Admin) => {
+//   console.log(a);
+// }
+// admin({name: "om", email: "om.gmail.com", permission:["editing", "tempring"]})
+
+interface User {
   name: string;
   email: string
 }
-interface Admin extends User  {
-  permission: string[]
+
+interface Admin extends User {
+  permissions: string[]
 }
 
-const user = (u : User) => {
+const user = (u: User) => {
   console.log(u);
 }
 user({name: "om", email: "om.gmail.com"})
 
-const admin = (a : Admin) => {
+const admin = (a: Admin) => {
   console.log(a);
 }
-admin({name: "om", email: "om.gmail.com", permission:["editing", "tempring"]})
+admin({name: "admin", email: "admin.gmail.com", permissions: ["edit", "checking", "remove"]})
 
