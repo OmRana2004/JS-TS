@@ -35,18 +35,36 @@
 // console.log(user2.age);
 // console.log(user1.permission);
 
-       // Object with Array Properties
+          // Readonly Properties
 type User = {
+    readonly id: number;
     name: string;
-    age?: number;
-    isActive: boolean
-    permission: string[];
 };
+
 const user: User = {
-    name: "om",
-    isActive: true,
-    permission:["ram", "sita"]
-    }
-    console.log(user.name);
-    console.log(user.permission);
+    id: 101,
+    name: "Om"
+};
+console.log(user);
+
+user.name = "ram"
+// user.id = 102 // YEA COMPILE TIME PAR ERROR DEGA
+console.log(user);
+
+
+
+       // Object with Array Properties
+// type User = {
+//     name: string;
+//     age?: number;
+//     isActive: boolean
+//     permission: string[];
+// };
+// const user: User = {
+//     name: "om",
+//     isActive: true,
+//     permission:["ram", "sita"]
+//     }
+//     console.log(user.name);
+//     console.log(user.permission);
     
