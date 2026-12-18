@@ -67,4 +67,17 @@ console.log(user);
 //     }
 //     console.log(user.name);
 //     console.log(user.permission);
-    
+
+
+      // MIXED ARRAY
+type Users = {
+    name: string;
+    skills: (string | number)[];// Mixed Array ([] ke saath)
+};
+
+const users: Users = {
+    name: "Om",
+    skills: ["JavaScript", "TypeScript", "React", "Node.js",22,108]
+};
+
+console.log(users.skills);
