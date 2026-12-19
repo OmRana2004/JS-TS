@@ -36,20 +36,20 @@
 // console.log(user1.permission);
 
           // Readonly Properties
-type User = {
-    readonly id: number;
-    name: string;
-};
+// type User = {
+//     readonly id: number;
+//     name: string;
+// };
 
-const user: User = {
-    id: 101,
-    name: "Om"
-};
-console.log(user);
+// const user: User = {
+//     id: 101,
+//     name: "Om"
+// };
+// console.log(user);
 
-user.name = "ram"
-// user.id = 102 // YEA COMPILE TIME PAR ERROR DEGA
-console.log(user);
+// user.name = "ram"
+// // user.id = 102 // YEA COMPILE TIME PAR ERROR DEGA
+// console.log(user);
 
 
 
@@ -70,14 +70,36 @@ console.log(user);
 
 
       // MIXED ARRAY
-type Users = {
+// type Users = {
+//     name: string;
+//     skills: (string | number)[];// Mixed Array ([] ke saath)
+// };
+
+// const users: Users = {
+//     name: "Om",
+//     skills: ["JavaScript", "TypeScript", "React", "Node.js",22,108]
+// };
+
+// console.log(users.skills);
+
+
+                 	// Partial<User>
+type User = {
     name: string;
-    skills: (string | number)[];// Mixed Array ([] ke saath)
-};
+    age: number;
+    email: string
+}
 
-const users: Users = {
-    name: "Om",
-    skills: ["JavaScript", "TypeScript", "React", "Node.js",22,108]
-};
+function updateUser (id: number, user: Partial <User>) {
+    console.log("ID -" ,id);
+    console.log(user);
+    
+}
+updateUser(108,{
+    name: "RAM"
+    });
+updateUser(101,{
+    name: "OM",
+    age: 22
+    });
 
-console.log(users.skills);
