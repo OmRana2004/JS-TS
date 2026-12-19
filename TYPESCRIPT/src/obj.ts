@@ -84,22 +84,39 @@
 
 
                  	// Partial<User>
+// type User = {
+//     name: string;
+//     age: number;
+//     email: string
+// }
+
+// function updateUser (id: number, user: Partial <User>) {
+//     console.log("ID -" ,id);
+//     console.log(user);
+    
+// }
+// updateUser(108,{
+//     name: "RAM"
+//     });
+// updateUser(101,{
+//     name: "OM",
+//     age: 22
+//     });
+
 type User = {
     name: string;
     age: number;
-    email: string
-}
+    email: string;
+};
 
-function updateUser (id: number, user: Partial <User>) {
-    console.log("ID -" ,id);
+const updateUser: Partial<User> = {
+    name: "Om"
+};
+console.log(updateUser);
+
+const uUser = (user: Partial <User>) => {
     console.log(user);
     
 }
-updateUser(108,{
-    name: "RAM"
-    });
-updateUser(101,{
-    name: "OM",
-    age: 22
-    });
+uUser({age: 22})
 
