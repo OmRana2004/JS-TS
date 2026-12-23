@@ -21,12 +21,20 @@
 // console.log(arr);
 
 
-   // TUPLE
-// const chai: [string , number] = ["masala", 20]
-// console.log(chai);
+                    // TUPLE
+// const chaiTuple: [string , number] = ["masala", 20]
+// console.log(chaiTuple);
 
+
+                     // NAMED TUPLE
 // const user: [name: string, age: number] = ["om", 22]
 // console.log(user);
+
+const t : [string, number] = ["om",22]
+console.log(t);
+t.push("ram",108)
+console.log(t);
+
 
     // ENUM
 enum Chai {
@@ -46,7 +54,7 @@ enum ChaiType {
     NORMAL = "normal"
 }
 function chaitype(ct: ChaiType) {
-    console.log(`Making ${ct}`);
+    console.log(`Making ${ct} Chai`);
 }
 chaitype(ChaiType.GINGER)
 
@@ -58,5 +66,14 @@ enum Sugars {
 }
 const s = Sugars.MEDIUM
 console.log(s);
+
+let chaiI : [name: string, price: number] = ["masala", 20]
+console.log(chaiI);
+
+
+
+
+
+
 
 
