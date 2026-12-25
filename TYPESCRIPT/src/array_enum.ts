@@ -30,65 +30,77 @@
 // const user: [name: string, age: number] = ["om", 22]
 // console.log(user);
 
-const t : [string, number] = ["om",22]
-console.log(t);
-t.push("ram",108)
-console.log(t);
+// const t : [string, number] = ["om",22]
+// console.log(t);
+// t.push("ram",108)
+// console.log(t);
 
 
-    // ENUM
-enum Chai {
-    MASALA,
-    GIGNGER,
-    NORMAL
+//     // ENUM
+// enum Chai {
+//     MASALA,
+//     GIGNGER,
+//     NORMAL
+// }
+// function chai(c: Chai) {
+//     console.log(c);
+// }
+// chai(Chai.NORMAL)
+
+//   ////////////////
+// enum ChaiType {
+//     MASALA = "masala",
+//     GINGER = "ginger",
+//     NORMAL = "normal"
+// }
+// function chaitype(ct: ChaiType) {
+//     console.log(`Making ${ct} Chai`);
+// }
+// chaitype(ChaiType.GINGER)
+
+// /////////////////////////
+// enum Sugars {
+//     LOW = "1TPS",
+//     MEDIUM = "2 TPS",
+//     HIGIH = "3TPS"
+// }
+// const s = Sugars.MEDIUM
+// console.log(s);
+
+// let chaiI : [name: string, price: number] = ["masala", 20]
+// console.log(chaiI);
+
+// type Lan = {
+//     name: string;
+//     rating: number;
+//     know: boolean
+// }
+
+// const langs : Lan[] = [{
+//     name: "JS",
+//     rating: 5,
+//     know: true
+// },
+// {
+//   name: "TS",
+//     rating: 5,
+//     know: true  
+// }
+// ]
+
+// console.log(langs);
+
+enum PaymentStatus {
+    Pending = "PENDING",
+    Paid = "PAID",
+    Failed = "FAILED"
 }
-function chai(c: Chai) {
-    console.log(c);
-}
-chai(Chai.NORMAL)
 
-  ////////////////
-enum ChaiType {
-    MASALA = "masala",
-    GINGER = "ginger",
-    NORMAL = "normal"
+function updatePayment(status: PaymentStatus){
+    console.log("Your Payment Status is: ", status);
 }
-function chaitype(ct: ChaiType) {
-    console.log(`Making ${ct} Chai`);
-}
-chaitype(ChaiType.GINGER)
-
-/////////////////////////
-enum Sugars {
-    LOW = "1TPS",
-    MEDIUM = "2 TPS",
-    HIGIH = "3TPS"
-}
-const s = Sugars.MEDIUM
-console.log(s);
-
-let chaiI : [name: string, price: number] = ["masala", 20]
-console.log(chaiI);
-
-type Lan = {
-    name: string;
-    rating: number;
-    know: boolean
-}
-
-const langs : Lan[] = [{
-    name: "JS",
-    rating: 5,
-    know: true
-},
-{
-  name: "TS",
-    rating: 5,
-    know: true  
-}
-]
-
-console.log(langs);
+updatePayment(PaymentStatus.Pending)
+updatePayment(PaymentStatus.Paid)
 
 
 
