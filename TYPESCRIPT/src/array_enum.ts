@@ -103,13 +103,20 @@
 // updatePayment(PaymentStatus.Paid)
 
             // PRODUCTION WAY
-type PaymentStatus = "PENDING" | "PAID" | "FAILED"
+// type PaymentStatus = "PENDING" | "PAID" | "FAILED"
 
-function updatePayment(status: PaymentStatus){
-    console.log("Your Payment Status is: ", status);
-}
-updatePayment("PENDING")
-updatePayment("PAID")
+// function updatePayment(status: PaymentStatus){
+//     console.log("Your Payment Status is: ", status);
+// }
+// updatePayment("PENDING")
+// updatePayment("PAID")
+
+let user: [number, string] = [22,"om"];
+console.log(user);
+let newU = user.map((newU) => newU.toString().toUpperCase())
+console.log(newU);
+
+
 
 
 
