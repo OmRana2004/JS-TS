@@ -22,7 +22,7 @@
 
 
                     // TUPLE
-// const chaiTuple: [string , number] = ["masala", 20]
+// const chaiTuple: [string, number] = ["masala", 20]
 // console.log(chaiTuple);
 
 
@@ -70,7 +70,25 @@ console.log(s);
 let chaiI : [name: string, price: number] = ["masala", 20]
 console.log(chaiI);
 
+type Lan = {
+    name: string;
+    rating: number;
+    know: boolean
+}
 
+const langs : Lan[] = [{
+    name: "JS",
+    rating: 5,
+    know: true
+},
+{
+  name: "TS",
+    rating: 5,
+    know: true  
+}
+]
+
+console.log(langs);
 
 
 
