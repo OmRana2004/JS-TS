@@ -116,6 +116,23 @@ console.log(user);
 let newU = user.map((newU) => newU.toString().toUpperCase())
 console.log(newU);
 
+type UserRecord = [number, string, string];
+
+const user1: UserRecord = [
+    101,
+    "Om",
+    "om@gmail.com"
+];
+
+const user2: UserRecord = [
+    102,
+    "Rahul",
+    "rahul@gmail.com"
+];
+
+console.log(user1,user2);
+
+
 
 
 
