@@ -90,17 +90,26 @@
 
 // console.log(langs);
 
-enum PaymentStatus {
-    Pending = "PENDING",
-    Paid = "PAID",
-    Failed = "FAILED"
-}
+// enum PaymentStatus {
+//     Pending = "PENDING",
+//     Paid = "PAID",
+//     Failed = "FAILED"
+// }
+
+// function updatePayment(status: PaymentStatus){
+//     console.log("Your Payment Status is: ", status);
+// }
+// updatePayment(PaymentStatus.Pending)
+// updatePayment(PaymentStatus.Paid)
+
+            // PRODUCTION WAY
+type PaymentStatus = "PENDING" | "PAID" | "FAILED"
 
 function updatePayment(status: PaymentStatus){
     console.log("Your Payment Status is: ", status);
 }
-updatePayment(PaymentStatus.Pending)
-updatePayment(PaymentStatus.Paid)
+updatePayment("PENDING")
+updatePayment("PAID")
 
 
 
